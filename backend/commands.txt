@@ -1,0 +1,8 @@
+docker build -t freecad-app .
+
+
+
+
+
+
+docker run -p 5000:5000 freecad-app

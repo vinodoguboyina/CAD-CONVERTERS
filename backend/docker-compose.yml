@@ -1,0 +1,13 @@
+
+
+services:
+  step-to-obj:
+    build: .
+    ports:
+      - "5000:5000"  
+    volumes:
+      - ./input:/app/input
+      - ./output:/app/output
+    environment:
+      - PYTHONUNBUFFERED=1  
+    restart: unless-stopped
